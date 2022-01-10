@@ -1,11 +1,9 @@
-#Engineering Exploration.
-##Course Project Data.
-###Student Information.
+
 
 Welcome to Engineering exploration Project.
 
-|Sl.no|
-|student name|address|hobbies|photos|
+|SL.no|student name|address|hobbies|
+|-----|------------|-------|-------|
 |1|Shaibaz|Dharwad|Reading Novels|
 |2|Nitish|Hubli|Playing Cricket|
 |3|Poorvi|Sirsi|Singing|
